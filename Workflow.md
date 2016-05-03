@@ -13,7 +13,7 @@ Optional:
 git clone git@github.com:mp1409/kislab.wiki.git
 ```
 
-## Software
+## Software bauen
 Alle Befehle im Ordner `<Repo>/code`.
 
 Bauen (Programm und Doxygen):
@@ -40,6 +40,11 @@ Aufräumen:
 ```
 ./clean.sh
 ```
+
+## Code conventions
+* Tabs not spaces ;-)
+* Make doxygen happy
+* Branch "master" sollte immer bauen (Branches für neue Features)
 
 ## Laborbericht bauen
 Alle Befehle im Ordner `<Repo>/laborbericht`.

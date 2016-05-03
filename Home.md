@@ -1,4 +1,3 @@
-# Übersicht
 * [[Aufgabenstellung]]
 * [[Zeitplan]]
 * [[Workflow]]

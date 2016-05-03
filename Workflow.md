@@ -40,3 +40,16 @@ Aufräumen:
 ```
 ./clean.sh
 ```
+
+## Laborbericht bauen
+Alle Befehle im Ordner `<Repo>/laborbericht`.
+
+Bauen:
+```
+./build.sh
+```
+
+Aufräumen:
+```
+./clean.sh
+```

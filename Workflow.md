@@ -44,6 +44,7 @@ Aufräumen:
 ## Code conventions
 * Tabs not spaces ;-)
 * Make doxygen happy
+* Headerfiles im include directory
 * Branch "master" sollte immer bauen (Branches für neue Features)
 
 ## Laborbericht bauen

@@ -47,7 +47,7 @@ Aufräumen:
   * Laborbericht: Uppercase + .tex
 * Tabs not spaces ;-)
 * Make doxygen happy
-* Headerfiles im include directory
+* Headerfiles in passenden Subdirs
 * Branch "master" sollte immer bauen (Branches für neue Features)
 * Doxygen-Tag "file" ohne Dateiname (geht auch so)
 * Kein Doxygen-Tag "author" (waren sowieso alles alle ;-)

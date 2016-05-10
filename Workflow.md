@@ -42,9 +42,14 @@ Aufräumen:
 ```
 
 ## Code conventions
+* Filenames:
+  * Code: Lowercase + .hh/.cc
+  * Laborbericht: Uppercase + .tex
 * Tabs not spaces ;-)
 * Make doxygen happy
 * Branch "master" sollte immer bauen (Branches für neue Features)
+* Doxygen-Tag "file" ohne Dateiname (geht auch so)
+* Kein Doxygen-Tag "author" (waren sowieso alles alle ;-)
 
 ## Laborbericht bauen
 Alle Befehle im Ordner `<Repo>/laborbericht`.

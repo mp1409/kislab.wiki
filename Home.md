@@ -1,4 +1,3 @@
-* [[Aufgabenstellung]]
-* [[Zeitplan]]
+* [[Projektablauf]]
 * [[Workflow]]
 * [[Hardware]]

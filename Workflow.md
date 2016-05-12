@@ -1,5 +1,5 @@
 ## Abhängigkeiten
-* clang
+* [Arduino-IDE](https://www.arduino.cc/en/Main/Software)
 * cppcheck
 * doxygen
 
@@ -16,19 +16,14 @@ git clone git@github.com:mp1409/kislab.wiki.git
 ## Software bauen
 Alle Befehle im Ordner `<Repo>/code`.
 
-Bauen (Programm und Doxygen):
-```
-scons
-```
+Bauen und ausführen über Arduino IDE.
+Nützliche Settings (Datei->Voreinstellungen) für die IDE:
+* Compiler-Warnungen: `Alle`
+* Externen Editor verwenden (Dann Datei parallel in externen Editor öffen, Arduino-Fenster aktualisiert automatisch beim Speichern mit anderem Editor)
 
 Code checking:
 ```
 ./check-code.sh
-```
-
-Programm ausführen:
-```
-./kislab
 ```
 
 Dokumentation bauen (liegt unter `<Repo>/code/doc/index.html`):
@@ -43,7 +38,7 @@ Aufräumen:
 
 ## Code conventions
 * Filenames:
-  * Code: Lowercase + .hh/.cc
+  * Code: Lowercase + .h/.cc/.ino
   * Laborbericht: Uppercase + .tex
 * Tabs not spaces ;-)
 * Make doxygen happy

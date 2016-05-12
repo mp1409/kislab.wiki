@@ -21,7 +21,7 @@ Nützliche Settings (Datei->Voreinstellungen) für die IDE:
 * Compiler-Warnungen: `Alle`
 * Externen Editor verwenden (Dann Datei parallel in externen Editor öffen, Arduino-Fenster aktualisiert automatisch beim Speichern mit anderem Editor)
 
-Zusätzlich exisitiert noch ein [CI-System]((https://travis-ci.org/mp1409/kislab) (führt effektiv den "Überprüfen"-Schritt der IDE aus).
+Zusätzlich exisitiert noch ein [CI-System](https://travis-ci.org/mp1409/kislab) (führt effektiv den "Überprüfen"-Schritt der IDE aus).
 
 Code checking:
 ```

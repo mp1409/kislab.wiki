@@ -64,8 +64,11 @@ Alternativ auch über Paketverwaltung der Distribution (z. B. Fedora, Arch Linux
 
 Bauen:
 ```
-./build_plots.sh (dauert relativ lange, deswegen in eigenes Skript ausgelagert)
 ./build.sh
+```
+Alternativ ohne Plots (dauert relativ lange):
+```
+./build_withoutplots.sh
 ```
 
 Aufräumen:

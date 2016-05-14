@@ -16,7 +16,11 @@ git clone git@github.com:mp1409/kislab.wiki.git
 ## Software bauen
 Alle Befehle im Ordner `<Repo>/code`.
 
-Bauen und ausführen über Arduino IDE.
+Bauen über Arduino IDE:
+* IDE starten
+* Datei->Öffnen von `<Repo>/code/kislab/kislab.ino`
+* "Überprüfen" klicken
+
 Nützliche Settings (Datei->Voreinstellungen) für die IDE:
 * Compiler-Warnungen: `Alle`
 * Externen Editor verwenden (Dann Datei parallel in externen Editor öffen, Arduino-Fenster aktualisiert automatisch beim Speichern mit anderem Editor)

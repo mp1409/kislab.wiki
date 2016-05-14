@@ -16,7 +16,7 @@ git clone git@github.com:mp1409/kislab.wiki.git
 ## Software bauen
 Alle Befehle im Ordner `<Repo>/code`.
 
-Bauen über (Arduino IDE)[https://www.arduino.cc/en/Main/Software]:
+Bauen über [Arduino IDE](https://www.arduino.cc/en/Main/Software):
 * IDE starten
 * Datei->Öffnen von `<Repo>/code/kislab/kislab.ino`
 * "Überprüfen" klicken

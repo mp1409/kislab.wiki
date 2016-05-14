@@ -55,10 +55,12 @@ Aufräumen:
 
 ## Laborbericht bauen
 Alle Befehle im Ordner `<Repo>/laborbericht`.
-Julia (zum erzeugen der Plots) installieren:
+
+Julia (zum Erzeugen der Plots) installieren:
 ```
 ./install_julia.sh
 ```
+Alternativ auch über Paketverwaltung der Distribution (z. B. Fedora, Arch Linux).
 
 Bauen:
 ```

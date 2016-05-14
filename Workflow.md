@@ -3,6 +3,21 @@
 * cppcheck
 * doxygen
 
+### Julia
+Wird zum Erzeugen der Plots verwendet.
+Alle Befehle im Ordner `<Repo>/laborbericht` ausführen.
+
+#### Installation über Skript
+`./install_julia.sh`
+
+#### Installation über Paketmanager
+Paket `julia` über Paketverwaltung der Distribution (z. B. Fedora, Arch Linux).
+
+Dann zusätzliche Pakete installieren:
+```
+./install_julia_pkgs.sh
+```
+
 ## Auschecken
 ```
 git clone git@github.com:mp1409/kislab.git
@@ -56,17 +71,11 @@ Aufräumen:
 ## Laborbericht bauen
 Alle Befehle im Ordner `<Repo>/laborbericht`.
 
-Julia (zum Erzeugen der Plots) installieren:
-```
-./install_julia.sh
-```
-Alternativ auch über Paketverwaltung der Distribution (z. B. Fedora, Arch Linux).
-
 Bauen:
 ```
 ./build.sh
 ```
-Alternativ ohne Plots (dauert relativ lange):
+Alternativ ohne Plots (mit dauert relativ lange):
 ```
 ./build_withoutplots.sh
 ```

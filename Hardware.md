@@ -12,3 +12,17 @@
 | 11  | Input  | Button 2          |
 | 12  | Output | LED 1             |
 | 13  | Output | LED 2             |
+
+## Tisch
+| Eigenschaft       | Beschreibung |
+|-------------------|--------------|
+| Abwürfhöhe        |              |
+| #Schwarzer Felder |              |
+| #Weißer Felder    |              |
+
+
+## Kugel
+| Eigenschaft       | Beschreibung |
+|-------------------|--------------|
+| Masse             |              |
+| Durchmesser       |              |

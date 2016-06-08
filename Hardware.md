@@ -16,13 +16,13 @@
 ## Tisch
 | Eigenschaft       | Beschreibung |
 |-------------------|--------------|
-| Abwürfhöhe        |              |
-| #Schwarzer Felder |              |
-| #Weißer Felder    |              |
+| Abwürfhöhe        |      750 mm  |
+| #Schwarzer Felder |       6      |
+| #Weißer Felder    |       6      |
 
 
 ## Kugel
 | Eigenschaft       | Beschreibung |
 |-------------------|--------------|
-| Masse             |              |
-| Durchmesser       |              |
+| Masse             |       8,5 g  |
+| Durchmesser       |      12 mm   |

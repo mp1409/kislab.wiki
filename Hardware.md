@@ -19,6 +19,7 @@
 | Abwürfhöhe        |      750 mm  |
 | #Schwarzer Felder |       6      |
 | #Weißer Felder    |       6      |
+| Lochlänge innen   |   ca. 55 mm  |
 
 
 ## Kugel

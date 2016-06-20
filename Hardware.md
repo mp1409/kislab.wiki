@@ -27,3 +27,7 @@
 |-------------------|--------------|
 | Masse             |       8,5 g  |
 | Durchmesser       |      12 mm   |
+
+## Fallzeit
+* t(h) = sqrt(2h/g) [Quelle](https://de.wikipedia.org/wiki/Freier_Fall#Freier_Fall_im_homogenen_Feld)
+* Eingesetzt: t(h) = sqrt(2 * 0.75mm / 9.81m/s^2) = 0.391 s = 391 ms
